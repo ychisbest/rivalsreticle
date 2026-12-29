@@ -1,0 +1,130 @@
+---
+interface ProofCard {
+  title: string;
+  body: string;
+}
+
+interface ComparisonRow {
+  method: string;
+  liveTargetTesting: string;
+  twoWayCodeEditing: string;
+  heroPresets: string;
+  speed: string;
+}
+
+interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+interface Props {
+  proof: {
+    eyebrow: string;
+    heading: string;
+    intro: string;
+    cards: ProofCard[];
+    highlights: string[];
+  };
+  comparison: {
+    eyebrow: string;
+    heading: string;
+    intro: string;
+    columns: string[];
+    rows: ComparisonRow[];
+  };
+  faq: {
+    eyebrow: string;
+    heading: string;
+    items: FaqItem[];
+  };
+}
+
+const { proof, comparison, faq } = Astro.props;
+const media = [
+  {
+    src: '/images/proof-range-workbench.webp',
+    alt: 'Live crosshair workbench showing the dark arena firing range and tuning controls',
+    width: 1280,
+    height: 800,
+  },
+  {
+    src: '/images/proof-code-library.webp',
+    alt: 'Marvel Rivals crosshair code library displaying live reticle previews and copy controls',
+    width: 1280,
+    height: 800,
+  },
+];
+---
+
+<section class="below-section" aria-labelledby="proof-heading">
+  <p class="eyebrow">{proof.eyebrow}</p>
+  <h2 id="proof-heading" class="section-heading">{proof.heading}</h2>
+  <p class="section-intro">{proof.intro}</p>
+
+  <div class="proof-grid">
+    {
+      proof.cards.map((card, i) => (
+        <article class="proof-card">
+          <div class="proof-media">
+            <img
+              src={media[i % media.length].src}
+              alt={media[i % media.length].alt}
+              width={media[i % media.length].width}
+              height={media[i % media.length].height}
+              loading="lazy"
+            />
+          </div>
+          <h3>{card.title}</h3>
+          <p>{card.body}</p>
+        </article>
+      ))
+    }
+  </div>
+
+  <div class="highlight-strip">
+    {proof.highlights.map((item) => <span class="highlight-chip">{item}</span>)}
+  </div>
+</section>
+
+<section class="below-section" aria-labelledby="compare-heading">
+  <p class="eyebrow">{comparison.eyebrow}</p>
+  <h2 id="compare-heading" class="section-heading">{comparison.heading}</h2>
+  <p class="section-intro">{comparison.intro}</p>
+
+  <div class="table-wrap">
+    <table class="compare-table">
+      <thead>
+        <tr>{comparison.columns.map((col) => <th>{col}</th>)}</tr>
+      </thead>
+      <tbody>
+        {
+          comparison.rows.map((row, idx) => (
+            <tr class={idx === 0 ? 'is-ours' : undefined}>
+              <td>{row.method}</td>
+              <td>{row.liveTargetTesting}</td>
+              <td>{row.twoWayCodeEditing}</td>
+              <td>{row.heroPresets}</td>
+              <td>{row.speed}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="below-section" aria-labelledby="faq-heading">
+  <p class="eyebrow">{faq.eyebrow}</p>
+  <h2 id="faq-heading" class="section-heading">{faq.heading}</h2>
+
+  <div class="faq-list">
+    {
+      faq.items.map((item) => (
+        <details class="faq-item">
+          <summary>{item.question}</summary>
+          <p>{item.answer}</p>
+        </details>
+      ))
+    }
+  </div>
+</section>

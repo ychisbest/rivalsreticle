@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CrosshairWorkbench from '../components/CrosshairWorkbench';
+import AdNativeBanner from '../components/ads/AdNativeBanner.astro';
+import ProofSections from '../components/ProofSections.astro';
+import humanCopy from '../data/humanCopy.json';
+
+const copy = humanCopy.routes.home;
+---
+
+<BaseLayout
+  title={copy.metaTitle}
+  description={copy.metaDescription}
+  pageKind="tool"
+  activePath="/"
+  canonicalPath="/"
+>
+  <section class="hero-compact">
+    <div>
+      <h1>{copy.h1}</h1>
+      <p>{copy.subtitle}</p>
+    </div>
+  </section>
+
+  <CrosshairWorkbench client:load />
+
+  <AdNativeBanner />
+
+  <ProofSections
+    proof={copy.proofSection}
+    comparison={copy.comparisonSection}
+    faq={copy.faqSection}
+  />
+</BaseLayout>

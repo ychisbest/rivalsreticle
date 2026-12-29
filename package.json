@@ -9,6 +9,7 @@
   },
   "scripts": {
     "dev": "astro dev",
+    "test": "node --test tests/reticleCodec.test.mjs",
     "build": "astro check && astro build",
     "preview": "astro build && wrangler dev --local --port 8787",
     "db:migrate:local": "wrangler d1 migrations apply rivalsreticle-db --local",

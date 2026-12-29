@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HeroPresets from '../../components/HeroPresets';
+import AdNativeBanner from '../../components/ads/AdNativeBanner.astro';
+import ProofSections from '../../components/ProofSections.astro';
+import humanCopy from '../../data/humanCopy.json';
+
+const copy = humanCopy.routes.heroes;
+---
+
+<BaseLayout
+  title={copy.metaTitle}
+  description={copy.metaDescription}
+  pageKind="tool"
+  activePath="/hero-presets/"
+  canonicalPath="/hero-presets/"
+>
+  <section class="hero-compact">
+    <div>
+      <h1>{copy.h1}</h1>
+      <p>{copy.subtitle}</p>
+    </div>
+  </section>
+
+  <HeroPresets client:load />
+
+  <AdNativeBanner />
+
+  <ProofSections
+    proof={copy.proofSection}
+    comparison={copy.comparisonSection}
+    faq={copy.faqSection}
+  />
+</BaseLayout>

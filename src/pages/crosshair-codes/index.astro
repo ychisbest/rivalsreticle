@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CodeLibrary from '../../components/CodeLibrary';
+import AdNativeBanner from '../../components/ads/AdNativeBanner.astro';
+import ProofSections from '../../components/ProofSections.astro';
+import humanCopy from '../../data/humanCopy.json';
+
+const copy = humanCopy.routes.codes;
+---
+
+<BaseLayout
+  title={copy.metaTitle}
+  description={copy.metaDescription}
+  pageKind="tool"
+  activePath="/crosshair-codes/"
+  canonicalPath="/crosshair-codes/"
+>
+  <section class="hero-compact">
+    <div>
+      <h1>{copy.h1}</h1>
+      <p>{copy.subtitle}</p>
+    </div>
+  </section>
+
+  <CodeLibrary client:load />
+
+  <AdNativeBanner />
+
+  <ProofSections
+    proof={copy.proofSection}
+    comparison={copy.comparisonSection}
+    faq={copy.faqSection}
+  />
+</BaseLayout>

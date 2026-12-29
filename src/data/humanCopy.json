@@ -1,0 +1,337 @@
+{
+  "chrome": {
+    "brandName": "rivalsreticle.",
+    "brandDisclaimer": "Independent fan tool · Not affiliated with Marvel or NetEase",
+    "privacyBadge": "100% browser-local · Instant import codes",
+    "nav": [
+      {
+        "label": "Generator",
+        "href": "/"
+      },
+      {
+        "label": "Code Library",
+        "href": "/crosshair-codes/"
+      },
+      {
+        "label": "Hero Presets",
+        "href": "/hero-presets/"
+      }
+    ],
+    "toolbar": {
+      "copyCode": "Copy code",
+      "copied": "Copied",
+      "pasteCode": "Paste import code",
+      "loadInEditor": "Open in editor",
+      "resetDefaults": "Reset",
+      "background": "Backdrop",
+      "bgBright": "Bright daylight",
+      "bgDark": "Dark interior",
+      "bgHighContrast": "High-contrast",
+      "targets": "Targets",
+      "targetsStatic": "Static",
+      "targetsMoving": "Moving",
+      "fireHint": "Move mouse to aim · Left-click to fire",
+      "reticleType": "Reticle type",
+      "lineThickness": "Line thickness",
+      "lineLength": "Line length",
+      "centerGap": "Center gap",
+      "opacity": "Opacity",
+      "outline": "Outline",
+      "centerDot": "Center dot",
+      "color": "Color",
+      "rotation": "Rotation",
+      "filterAll": "All roles",
+      "filterVanguard": "Vanguard",
+      "filterDuelist": "Duelist",
+      "filterStrategist": "Strategist",
+      "searchPlaceholder": "Search hero or style..."
+    }
+  },
+  "routes": {
+    "home": {
+      "metaTitle": "rivalsreticle. — Marvel Rivals Crosshair Generator & Live Firing Range",
+      "metaDescription": "Build, test, and copy Marvel Rivals crosshair import codes in your browser. Aim on bright, dark, and moving targets with real-time two-way code sync.",
+      "h1": "Design and test your Marvel Rivals crosshair before you queue",
+      "subtitle": "Tweak thickness, gap, length, outline, dot, color, and rotation against a live firing range. Paste any in-game import code to inspect it, refine it, and copy it straight back into Marvel Rivals.",
+      "proofSection": {
+        "eyebrow": "Built for real matches",
+        "heading": "Stop guessing how a crosshair will look mid-fight",
+        "intro": "A thin neon line looks sharp on a solid settings screen and disappears against bright skyboxes or chaotic teamfights. Test visibility under real motion before pasting it into the game.",
+        "cards": [
+          {
+            "title": "Live firing range with bright, dark, and moving targets",
+            "body": "Move your mouse to aim and left-click to check firing spread directly on the canvas. Flip between bright outdoor backdrops, dark interiors, and high-contrast solids, then track moving targets to see if your center gap stays readable."
+          },
+          {
+            "title": "Two-way import code sync with zero guesswork",
+            "body": "Every slider maps directly to Marvel Rivals' native semicolon import code format. Paste a friend's code to load the exact reticle instantly, make one small tweak to the outline or gap, and copy the updated string straight into your settings."
+          }
+        ],
+        "highlights": [
+          "Live firing spread",
+          "Bright & dark backdrops",
+          "Two-way code sync",
+          "No login required"
+        ]
+      },
+      "comparisonSection": {
+        "eyebrow": "Compare setups",
+        "heading": "Why tune reticles here instead of in a static list",
+        "intro": "Copying blind codes works until the reticle vanishes on the first bright map. Testing and adjusting in one tab cuts out the back-and-forth.",
+        "columns": [
+          "Method",
+          "Live Target Testing",
+          "Two-Way Code Editing",
+          "Hero Presets",
+          "Speed"
+        ],
+        "rows": [
+          {
+            "method": "rivalsreticle",
+            "liveTargetTesting": "Bright/dark backdrops & moving targets",
+            "twoWayCodeEditing": "Paste, tweak sliders, copy updated code",
+            "heroPresets": "Grouped by Vanguard, Duelist & Strategist",
+            "speed": "Instant in browser, no launch needed"
+          },
+          {
+            "method": "In-Game Settings Menu",
+            "liveTargetTesting": "Static preview until loading practice range",
+            "twoWayCodeEditing": "Manual paste and menu clicking",
+            "heroPresets": "Per-hero setup done by hand",
+            "speed": "Slow when testing multiple ideas"
+          },
+          {
+            "method": "Static Code Lists",
+            "liveTargetTesting": "None—blind copy and paste",
+            "twoWayCodeEditing": "Copy only, cannot adjust values",
+            "heroPresets": "Scattered posts of varying quality",
+            "speed": "Fast to copy, slow to fix flaws"
+          },
+          {
+            "method": "Screenshot Guides",
+            "liveTargetTesting": "Still image against one background",
+            "twoWayCodeEditing": "Must retype every slider manually",
+            "heroPresets": "Hard to filter by role or weapon",
+            "speed": "Slowest and easy to misread"
+          }
+        ]
+      },
+      "faqSection": {
+        "eyebrow": "FAQ",
+        "heading": "Crosshair generator questions",
+        "items": [
+          {
+            "question": "How do I import a crosshair code into Marvel Rivals?",
+            "answer": "Open Settings in Marvel Rivals, go to Keyboard (or Controller) > Combat, scroll to the Reticle section, and click Import Save. Paste the code you copied from rivalsreticle and confirm to apply it immediately."
+          },
+          {
+            "question": "Can I paste someone else's code here to tweak it?",
+            "answer": "Yes. Paste any valid semicolon-separated Marvel Rivals import code into the code box and the editor immediately updates every slider and the live firing range. Change the color, gap, or outline and copy the new code right back out."
+          },
+          {
+            "question": "Why should I add an outline for bright and dark maps?",
+            "answer": "Pure white or cyan lines blend into bright skies, while dark shades disappear inside shadowed rooms. A thin dark outline around a high-contrast inner color keeps the reticle crisp on every map without blocking your target."
+          },
+          {
+            "question": "Why do different heroes need different crosshairs?",
+            "answer": "Hitscan heroes benefit from a tight dot or small cross that keeps the center pixel clear for headshots. Projectile and shotgun heroes often read better with a wider gap or reference lines that match spread and travel time, while melee heroes usually need less screen clutter."
+          },
+          {
+            "question": "Does this tool modify game files or trigger anti-cheat?",
+            "answer": "No. rivalsreticle runs entirely in your browser and never touches game files, memory, or running processes. It only generates plain text import codes that use Marvel Rivals' built-in reticle settings."
+          }
+        ]
+      }
+    },
+    "codes": {
+      "metaTitle": "rivalsreticle. — Marvel Rivals Crosshair Codes Library",
+      "metaDescription": "Browse clean, high-visibility Marvel Rivals crosshair codes—minimal dots, precision crosses, sniper brackets, diamonds, and cyan or gold reticles ready to copy or tweak.",
+      "h1": "Marvel Rivals crosshair codes ready to copy or tweak",
+      "subtitle": "Pick from minimal dots, crisp crosses, sniper boxes, diamond/kunai styles, and high-visibility cyan or gold reticles. Copy a code straight into the game or load it in the editor to fine-tune every slider.",
+      "proofSection": {
+        "eyebrow": "Honest, native presets",
+        "heading": "Every code uses real in-game geometry—no fake mockups",
+        "intro": "Instead of doctored images that look nothing like the live client, every preset in this library is built strictly from parameters Marvel Rivals' own reticle system actually supports.",
+        "cards": [
+          {
+            "title": "Test before you commit to a ranked match",
+            "body": "Open any library card in the live editor to check how it reads against bright outdoor daylight, dark corridors, and moving targets. Adjust line thickness, center gap, or rotation if your monitor resolution needs a slightly bolder look."
+          },
+          {
+            "title": "One-click copy with transparent settings",
+            "body": "Grab the import code directly when you just want a clean starting point, or paste your current in-game code into the editor to compare it side by side with popular pro-style minimal dots and precision crosses."
+          }
+        ],
+        "highlights": [
+          "Native reticle settings only",
+          "One-click code copy",
+          "Open any card in editor",
+          "Cyan, gold & white options"
+        ]
+      },
+      "comparisonSection": {
+        "eyebrow": "Compare libraries",
+        "heading": "A practical code library instead of dead screenshots",
+        "intro": "Finding a good code is only half the job—making it fit your screen size, color vision, and main hero takes live adjustment.",
+        "columns": [
+          "Method",
+          "Live Target Testing",
+          "Two-Way Code Editing",
+          "Hero Presets",
+          "Speed"
+        ],
+        "rows": [
+          {
+            "method": "rivalsreticle",
+            "liveTargetTesting": "Preview on bright, dark & moving targets",
+            "twoWayCodeEditing": "Load any card to tweak every slider",
+            "heroPresets": "Role & weapon filters built in",
+            "speed": "Copy or edit in one click"
+          },
+          {
+            "method": "In-Game Settings Menu",
+            "liveTargetTesting": "Requires loading into the range",
+            "twoWayCodeEditing": "Slow manual slider changes",
+            "heroPresets": "No curated preset library",
+            "speed": "Good once you know the exact code"
+          },
+          {
+            "method": "Static Code Lists",
+            "liveTargetTesting": "No interactive target preview",
+            "twoWayCodeEditing": "Fixed strings, no way to adjust",
+            "heroPresets": "Often outdated or uncategorized",
+            "speed": "Fast to grab, hard to customize"
+          },
+          {
+            "method": "Screenshot Guides",
+            "liveTargetTesting": "Single cropped frame only",
+            "twoWayCodeEditing": "Re-enter values manually",
+            "heroPresets": "Rarely grouped cleanly",
+            "speed": "Slow to browse and copy"
+          }
+        ]
+      },
+      "faqSection": {
+        "eyebrow": "FAQ",
+        "heading": "Code library questions",
+        "items": [
+          {
+            "question": "How do I use a code from the library in Marvel Rivals?",
+            "answer": "Click Copy code on any preset card. Inside Marvel Rivals, open Settings > Keyboard (or Controller) > Combat > Reticle, select Import Save, paste the code, and confirm."
+          },
+          {
+            "question": "Can I change the color or size of a preset before copying it?",
+            "answer": "Yes. Click Open in editor on any card to load its exact settings into the generator, adjust color, thickness, opacity, or center gap on the live firing range, and copy your personalized code."
+          },
+          {
+            "question": "Are these novelty shapes actually possible inside the game?",
+            "answer": "Yes. Every preset here sticks strictly to the geometric options Marvel Rivals supports natively. We skip impossible mockups so the reticle you test in the browser matches what appears in your match."
+          },
+          {
+            "question": "Why are cyan and gold popular crosshair colors?",
+            "answer": "Bright cyan and warm gold stand out sharply against neutral stone, foliage, and red enemy outlines across most maps, especially when paired with a subtle dark outline."
+          },
+          {
+            "question": "Is this tool safe to use with Marvel Rivals?",
+            "answer": "Completely. It never interacts with the game client, files, or network traffic. You are only copying standard reticle import codes using the game's built-in feature."
+          }
+        ]
+      }
+    },
+    "heroes": {
+      "metaTitle": "rivalsreticle. — Marvel Rivals Hero Crosshair Presets by Role",
+      "metaDescription": "Find practical Marvel Rivals crosshair presets grouped by Vanguard, Duelist, and Strategist roles and weapon types—hitscan, projectile, spread, and melee.",
+      "h1": "Hero crosshair presets grouped by role and weapon type",
+      "subtitle": "Filter clean starting points for Vanguard, Duelist, and Strategist heroes based on how their weapons actually fire. Copy directly or tweak in the live firing range.",
+      "proofSection": {
+        "eyebrow": "Matched to how you aim",
+        "heading": "Practical presets built around weapon feel, not gimmicks",
+        "intro": "There is no single best crosshair for every roster slot. Filter by role and weapon style to start with a reticle that respects your sightlines, spread, and tracking needs.",
+        "cards": [
+          {
+            "title": "Test role presets against bright, dark, and moving targets",
+            "body": "Tracking a fast Duelist across a lit courtyard feels very different from holding an angle in a dark doorway. Load any hero preset into the firing range to check readability under movement and recoil spread."
+          },
+          {
+            "title": "Copy per-hero codes with two-way editing",
+            "body": "Start from a native, playable preset tuned for hitscan precision, projectile lead, or close-range brawling. Paste your own code anytime to fine-tune the outline, center dot, or color before saving it to that hero in-game."
+          }
+        ],
+        "highlights": [
+          "Vanguard, Duelist & Strategist",
+          "Hitscan, projectile & melee",
+          "Native game parameters only",
+          "Instant load into editor"
+        ]
+      },
+      "comparisonSection": {
+        "eyebrow": "Compare approaches",
+        "heading": "Finding the right starting reticle for each role",
+        "intro": "Organizing reticles by role and firing style saves you from scrolling through dozens of mismatched codes between matches.",
+        "columns": [
+          "Method",
+          "Live Target Testing",
+          "Two-Way Code Editing",
+          "Hero Presets",
+          "Speed"
+        ],
+        "rows": [
+          {
+            "method": "rivalsreticle",
+            "liveTargetTesting": "Test spread and motion immediately",
+            "twoWayCodeEditing": "Customize any role preset before copying",
+            "heroPresets": "Filtered by role and weapon type",
+            "speed": "Fast to pick, test, and apply"
+          },
+          {
+            "method": "In-Game Settings Menu",
+            "liveTargetTesting": "Slow switch between menu and range",
+            "twoWayCodeEditing": "Per-hero edits require manual sliders",
+            "heroPresets": "Blank slate for each hero",
+            "speed": "Time-consuming across a full roster"
+          },
+          {
+            "method": "Static Code Lists",
+            "liveTargetTesting": "No target preview",
+            "twoWayCodeEditing": "Cannot tweak for your monitor",
+            "heroPresets": "Mixed roles with little context",
+            "speed": "Quick copy, hit-or-miss results"
+          },
+          {
+            "method": "Screenshot Guides",
+            "liveTargetTesting": "Static preview only",
+            "twoWayCodeEditing": "Manual re-entry for every hero",
+            "heroPresets": "Hard to compare side by side",
+            "speed": "Slowest workflow"
+          }
+        ]
+      },
+      "faqSection": {
+        "eyebrow": "FAQ",
+        "heading": "Hero preset questions",
+        "items": [
+          {
+            "question": "How do I assign a crosshair code to a specific hero?",
+            "answer": "In Marvel Rivals, go to Settings > Keyboard (or Controller) > Combat, pick the specific hero from the hero selector at the top, scroll to Reticle, and click Import Save to paste that hero's code."
+          },
+          {
+            "question": "Why use different reticles for hitscan, projectile, and melee heroes?",
+            "answer": "Hitscan weapons reward a compact dot or tight cross that leaves the target's head unobstructed. Projectile heroes can benefit from subtle horizontal cues for leading targets, while melee heroes generally stay cleaner with minimal center clutter."
+          },
+          {
+            "question": "Are these hero presets compatible with the real in-game reticle system?",
+            "answer": "Yes. Every preset is restricted to geometry the native Marvel Rivals reticle editor supports—no exaggerated mockups or impossible overlays."
+          },
+          {
+            "question": "Can I tweak a hero preset if I prefer a thicker outline or brighter color?",
+            "answer": "Yes. Open any preset in the generator, adjust the outline, thickness, dot, or color while testing against bright and dark backdrops, and copy the updated import code."
+          },
+          {
+            "question": "Can using imported crosshair codes get me banned?",
+            "answer": "No. You are using the official import code feature built directly into Marvel Rivals' settings menu. rivalsreticle stays 100% in your browser and never modifies any game files."
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# rivalsreticle.com
+
+> Independent fan tool for building, testing, and copying Marvel Rivals crosshair import codes in the browser. Not affiliated with Marvel or NetEase.
+
+## Interactive Tools
+- [Crosshair Generator & Live Firing Range](https://rivalsreticle.com/): Two-way 13-segment semicolon import code editor with live firing spread animation, bright/dark/grid/desert backdrops, and moving targets.
+- [Crosshair Code Library](https://rivalsreticle.com/crosshair-codes/): 18 honest, native-geometry crosshair presets with live canvas previews, one-click copy, and open-in-editor loading.
+- [Hero Crosshair Presets](https://rivalsreticle.com/hero-presets/): 18 role-grouped presets across Duelist, Vanguard, and Strategist heroes filtered by weapon type.
+
+## Support
+- [Privacy Policy](https://rivalsreticle.com/privacy/)
+- [Terms of Use](https://rivalsreticle.com/terms/)
+- [Disclaimer](https://rivalsreticle.com/disclaimer/)
+- [Contact](https://rivalsreticle.com/contact/)
