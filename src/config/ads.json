@@ -1,0 +1,22 @@
+{
+  "enabled": false,
+  "provider": "",
+  "adsenseGate": {
+    "minConsecutiveDays": 7,
+    "minDailyRealUv": 50,
+    "minTier1Share": 0.25,
+    "day30EvalDate": "2027-01-28",
+    "day30MinRealUv": 300,
+    "maxMuteUntil": "2027-02-11"
+  },
+  "nativeBanner": {
+    "scriptUrl": "",
+    "containerId": ""
+  },
+  "socialBar": {
+    "scriptUrl": ""
+  },
+  "smartlink": {
+    "url": ""
+  }
+}

@@ -1,0 +1,25 @@
+---
+import { getAdsConfig } from '../../lib/adsConfig';
+
+const ads = getAdsConfig();
+const active =
+  ads.enabled &&
+  Boolean(ads.nativeBanner.scriptUrl) &&
+  Boolean(ads.nativeBanner.containerId);
+---
+
+{
+  active && (
+    <aside class="rec-shelf" aria-label="Sponsored recommendation">
+      <div class="rec-strip" data-ad-slot="native-banner">
+        <div id={ads.nativeBanner.containerId}></div>
+        <script
+          is:inline
+          async
+          data-cfasync="false"
+          src={ads.nativeBanner.scriptUrl}
+        ></script>
+      </div>
+    </aside>
+  )
+}
